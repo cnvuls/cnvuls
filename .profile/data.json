@@ -1,13 +1,13 @@
 {
- "key": "3f77f3bf",
+ "key": "4d52491c",
  "stars": 20,
- "contributions": 180,
- "repos": 7,
+ "contributions": 182,
+ "repos": 8,
  "followers": 7,
  "languages": [
   [
    "Python",
-   83948
+   87465
   ],
   [
    "SCSS",
@@ -125,7 +125,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 4,
     "day": 26,
     "today": true
    }
@@ -226,6 +226,15 @@
    "fork": false,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "niri-animation-collection",
+   "url": "https://github.com/cnvuls/niri-animation-collection",
+   "text": "a collection of niri shaders",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {
